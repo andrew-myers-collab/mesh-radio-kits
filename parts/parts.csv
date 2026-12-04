@@ -1,0 +1,9 @@
+part_id,name,spec,qty_per_kit,unit,safety_note,alt_ok
+P-001,LoRa radio board,915 MHz band; USB-C; no built-in cell required,1,each,none,yes
+P-002,Antenna,915 MHz band; supplied with the board or matched to it; standard gain only,1,each,Never transmit with no antenna fitted,no
+P-003,USB power bank,Listed pack; 5 V USB output; 5000 to 10000 mAh; built-in protection circuit,1,each,Do not use a swollen or damaged pack,yes
+P-004,USB cable,USB-C; 0.3 to 1 m; data and power,1,each,none,yes
+P-005,Case,Plastic; vented; fits the board and the antenna; holds the power bank,1,each,Do not seal the power bank in an airtight case,yes
+P-006,Mounting strip,Removable adhesive or hook-and-loop strip,2,each,Do not stick it to a hot surface,yes
+P-007,Label card,Printed node card; card stock; about 9 x 5 cm,1,each,none,yes
+P-008,Resealable bag,Clear plastic; fits the case; for dust and rain when stored,1,each,Keep away from small children,yes

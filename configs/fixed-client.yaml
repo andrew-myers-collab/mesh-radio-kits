@@ -1,0 +1,19 @@
+# Node profile: fixed-client (stays in one place, for example in a window).
+# card-channel: Demo Mesh
+owner: "Kit 02"
+owner_short: "K02"
+channel_url: "PLACEHOLDER"
+config:
+  device:
+    role: CLIENT
+  lora:
+    region: US
+    modem_preset: LONG_FAST
+    hop_limit: 3
+    tx_enabled: true
+    tx_power: 20
+  position:
+    gps_mode: NOT_PRESENT
+  bluetooth:
+    enabled: true
+    mode: RANDOM_PIN

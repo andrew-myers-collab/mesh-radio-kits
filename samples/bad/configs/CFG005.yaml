@@ -1,0 +1,19 @@
+# BAD SAMPLE CFG005: client (handheld or desk node for one neighbor).
+# card-channel: Demo Mesh
+owner: "Kit 01"
+owner_short: "B05"
+channel_url: "https://example.invalid/not-a-real-link"
+config:
+  device:
+    role: CLIENT
+  lora:
+    region: US
+    modem_preset: LONG_FAST
+    hop_limit: 3
+    tx_enabled: true
+    tx_power: 20
+  position:
+    gps_mode: NOT_PRESENT
+  bluetooth:
+    enabled: true
+    mode: RANDOM_PIN
