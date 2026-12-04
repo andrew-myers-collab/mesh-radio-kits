@@ -2,6 +2,8 @@ DRAFT. Not tested with real radios by the build job. Not for emergency calls.
 
 # mesh-radio-kits
 
+[![ci](https://github.com/andrew-myers-collab/mesh-radio-kits/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/mesh-radio-kits/actions/workflows/ci.yml)
+
 When phones and internet fail in an outage, neighbors can still send short text messages over low-power LoRa mesh radios. This repository holds the parts list, three node configuration files, the setup procedure, and the test procedure for a neighborhood Meshtastic kit. It also holds a Python linter that checks the documents, the parts list, and the configuration files.
 
 ## Quick start (30 seconds)
